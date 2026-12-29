@@ -29,6 +29,7 @@ Umrechner ist ein Programm zur Umwandlung von Dezimalzahlen in andere Zahlensyst
 * Die Bedienung des Programms erfolgt über die Tastatur unter Verwendung der Tabulator-Taste oder per Maus. 
 * Die Ergebnisliste kann Dezimalzahlen von 0 bis 65536 darstellen. Ausnahme: bei römischen Zahlen beträgt der Dezimalzahlbereich 1 bis 3999. 
 * Alle Daten der Ergebnisliste können sicher und schnell kopiert werden.
+* Mit ausführlicher Hilfe-Datei: Umrechner-Hilfe.chm
 
 
 ## ✨ Verwendete Technologien
