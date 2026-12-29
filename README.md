@@ -4,7 +4,7 @@ Ein einfaches und schnelles Windows-Programm zum Umrechnen von Dezimalzahlen in 
 
 ## 📥 Download & Installation
 
-1. Gehe rechts auf der Seite auf **[Releases](https://github.com/ChickenPX/releases)** (oder klicke auf das neueste Release).
+1. Gehe rechts auf der Seite auf **[Releases](https://github.com/ChickenPX/Umrechner/releases)** (oder klicke auf das neueste Release).
 2. Lade dir unter *Assets* die Datei **`Umrechner.exe`** herunter.
 3. Starte das Programm per Doppelklick – eine Installation ist nicht notwendig.
 
